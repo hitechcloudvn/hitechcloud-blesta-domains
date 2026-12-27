@@ -1,0 +1,25 @@
+{
+    "version": "0.1.0",
+    "name": "HitechcloudDomains.name",
+    "description": "HitechcloudDomains.description",
+    "type": "registrar",
+    "features": {"dns_management": 0, "email_forwarding": 0, "id_protection": 0, "epp_code": 1},
+    "authors": [
+        {
+            "name": "HiTechCloud",
+            "url": "https://github.com/hitechcloudvn/hitechcloud-blesta-domains"
+        }
+    ],
+    "service": {
+        "name_key": "domain"
+    },
+    "package": {
+        "name_key": "domain"
+    },
+    "module": {
+        "row": "HitechcloudDomains.module_row",
+        "rows": "HitechcloudDomains.module_row_plural",
+        "row_key": "account_name"
+    },
+    "icon": "bi-globe"
+}

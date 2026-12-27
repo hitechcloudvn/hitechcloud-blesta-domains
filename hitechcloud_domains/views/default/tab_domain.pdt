@@ -1,0 +1,15 @@
+<h6><?php echo $this->Html->safe($domain); ?></h6>
+<?php $this->Form->create(); $this->Form->fieldHidden('hitechcloud_action', 'ns'); ?>
+<label class="form-label"><?php $this->_('HiTechCloud.nameservers'); ?></label>
+<?php for ($i = 0; $i < 4; $i++) { ?>
+<div class="mb-2"><?php $this->Form->fieldText('ns[]', $ns[$i] ?? '', ['class' => 'form-control']); ?></div>
+<?php } ?>
+<button type="submit" class="btn btn-sm btn-primary"><?php $this->_('HiTechCloud.save'); ?></button>
+<?php $this->Form->end(); ?>
+<hr>
+<?php foreach (['lock' => 'HiTechCloud.lock', 'unlock' => 'HiTechCloud.unlock', 'epp' => 'HiTechCloud.epp'] as $action => $label) {
+    $this->Form->create(null, ['class' => 'd-inline']);
+    $this->Form->fieldHidden('hitechcloud_action', $action); ?>
+    <button type="submit" class="btn btn-sm btn-outline-secondary"><?php $this->_($label); ?></button>
+    <?php $this->Form->end();
+} ?>
