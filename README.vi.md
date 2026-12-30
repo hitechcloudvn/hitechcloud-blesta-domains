@@ -1,8 +1,18 @@
-# Registrar tên miền HiTechCloud cho Blesta
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud Tên miền cho Blesta: Module registrar Blesta cho tên miền .vn và quốc tế"></p>
 
-[English](README.md) · Thuộc bộ [module đại lý HiTechCloud cho Blesta](https://github.com/hitechcloudvn/hitechcloud-blesta-core)
+# HiTechCloud Tên miền cho Blesta
 
-Module registrar Blesta **`hitechcloud_domains`**: đăng ký, chuyển về, gia hạn tên miền .vn và quốc tế trên tài khoản đại lý my.hitechcloud.vn qua User API công khai.
+[English](README.md) · **Tiếng Việt**
+
+Module registrar Blesta `hitechcloud_domains`. Module đăng ký, chuyển về và gia hạn tên miền trên tài khoản đại lý [my.hitechcloud.vn](https://my.hitechcloud.vn) của bạn qua User API công khai, và có tab tên miền cho cả nhân viên lẫn khách. Mã dùng chung là [hitechcloud-blesta-core](https://github.com/hitechcloudvn/hitechcloud-blesta-core), đã đóng gói trong zip phát hành.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-blesta-domains-vi.pptx), [PDF](docs/presentation/hitechcloud-blesta-domains-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Module registrar làm được gì: Tra cứu tên; Đăng ký hoặc chuyển về; Gia hạn; Tab tên miền; Liên hệ; Huỷ"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Liên hệ → Tra cứu → Đặt đơn → Trả tiền"></p>
 
 ## Yêu cầu
 
@@ -10,7 +20,7 @@ Blesta 5.x / 6.x, PHP 8.2+, tài khoản my.hitechcloud.vn có token cá nhân (
 
 ## Cài đặt
 
-1. Tải `hitechcloud-blesta-domains-vX.Y.Z.zip` ở [Releases](../../releases), giải nén vào `components/modules/` (được `components/modules/hitechcloud_domains/`, thư viện trong `vendor/`).
+1. Tải `hitechcloud-blesta-domains-vX.Y.Z.zip` ở [Releases](https://github.com/hitechcloudvn/hitechcloud-blesta-domains/releases), giải nén vào `components/modules/` (được `components/modules/hitechcloud_domains/`, thư viện trong `vendor/`).
 2. Settings → Company → Modules → Available → cài **HiTechCloud Domains**, thêm tài khoản: môi trường **OTE sandbox** trước, token, *trả hoá đơn gốc bằng số dư*.
 3. Tạo gói tên miền (hoặc dùng plugin Domains) với module này và đặt giá các đuôi.
 
@@ -28,7 +38,7 @@ Blesta 5.x / 6.x, PHP 8.2+, tài khoản my.hitechcloud.vn có token cá nhân (
 | `cancelService` | Tắt tự gia hạn (`PUT /domain/{id}/autorenew`); API không cho xoá tên miền |
 | `suspendService`, `updateEppCode` | User API không có → báo lỗi |
 
-## Giới hạn (nói thẳng)
+## Giới hạn
 
 - Thao tác User API không có sẽ **báo lỗi rõ ràng**, không giả thành công.
 - Dịch vụ gốc tính tiền vào tài khoản HiTechCloud của bạn từ lúc tạo.
@@ -41,3 +51,7 @@ Module này **chưa** chạy trong một bản Blesta thật: Blesta là phần 
 ## Giấy phép
 
 MIT
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.vi.md)
