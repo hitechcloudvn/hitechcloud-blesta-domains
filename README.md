@@ -1,8 +1,18 @@
-# HiTechCloud domain registrar for Blesta
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud Domain Registrar for Blesta: Blesta registrar module for .vn and international domains"></p>
 
-[Tiếng Việt](README.vi.md) · Part of the [HiTechCloud reseller modules for Blesta](https://github.com/hitechcloudvn/hitechcloud-blesta-core)
+# HiTechCloud Domain Registrar for Blesta
 
-Blesta registrar module **`hitechcloud_domains`**: register, transfer and renew .vn and international domains on your my.hitechcloud.vn reseller account through the public User API.
+**English** · [Tiếng Việt](README.vi.md)
+
+Blesta registrar module `hitechcloud_domains`. It registers, transfers and renews domains on your [my.hitechcloud.vn](https://my.hitechcloud.vn) reseller account through the public User API, and gives staff and customers a domain tab. The shared code is [hitechcloud-blesta-core](https://github.com/hitechcloudvn/hitechcloud-blesta-core), bundled in the release zip.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-blesta-domains-en.pptx), [PDF](docs/presentation/hitechcloud-blesta-domains-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the registrar module does: Availability; Register or transfer; Renewal; Domain tab; Contacts; Cancel"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Contact → Lookup → Order → Payment"></p>
 
 ## Requirements
 
@@ -10,7 +20,7 @@ Blesta 5.x / 6.x, PHP 8.2+, a my.hitechcloud.vn account with a personal access t
 
 ## Install
 
-1. Download `hitechcloud-blesta-domains-vX.Y.Z.zip` from [Releases](../../releases) and extract it into `components/modules/` (you get `components/modules/hitechcloud_domains/` with its dependencies in `vendor/`).
+1. Download `hitechcloud-blesta-domains-vX.Y.Z.zip` from [Releases](https://github.com/hitechcloudvn/hitechcloud-blesta-domains/releases) and extract it into `components/modules/` (you get `components/modules/hitechcloud_domains/` with its dependencies in `vendor/`).
 2. Settings → Company → Modules → Available → install **HiTechCloud Domains**, then add an account: environment **OTE sandbox** first, token, *pay upstream invoices from account credit*.
 3. Create a domain package (or use the Domains plugin) with this module and set your TLD prices.
 
@@ -28,7 +38,7 @@ Blesta 5.x / 6.x, PHP 8.2+, a my.hitechcloud.vn account with a personal access t
 | `cancelService` | Turns auto-renew off (`PUT /domain/{id}/autorenew`); a domain cannot be deleted through the API |
 | `suspendService`, `updateEppCode` | Not in the User API → error |
 
-## Limitations (honest)
+## Limitations
 
 - Operations the User API does not offer **fail with a clear error** instead of pretending to succeed.
 - The upstream service is billed to your HiTechCloud account when it is created.
@@ -41,3 +51,7 @@ This module was **not** run inside a real Blesta installation: Blesta is commerc
 ## License
 
 MIT
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
